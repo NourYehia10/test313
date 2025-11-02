@@ -22,5 +22,5 @@ class TestCalculator(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.calc.divide(10, 0)
 
-if _name_ == "_main_":
+if __name__ == "_main_":
     unittest.main()
